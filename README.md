@@ -7,3 +7,5 @@ The images are refreshed by its GitHub Actions workflow.
 
 - [Overview image](overview.svg)
 - [Languages image](languages.svg)
+
+![Repo views](https://views.michaelmoskie.com/repo/pubstats.svg)
